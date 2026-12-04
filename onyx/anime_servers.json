@@ -10,6 +10,20 @@
     "name": "HD-2",
     "key": "HD-2",
     "type": "embed",
+    "dub_link":  "https://echo-anime.vercel.app/api/v2/playembed/https://megavid.buzz/ani/{AniListID}/{episodeNo}/dub",
+    "sub_link": "https://echo-anime.vercel.app/api/v2/playembed/https://megavid.buzz/ani/{AniListID}/{episodeNo}/sub"
+  }  ,
+  {
+    "name": "HD-3",
+    "key": "HD-3",
+    "type": "embed",
+    "dub_link":  "https://echo-anime.vercel.app/api/v2/playembed/https://zokoanime.video/stream/mal/{AniListID}/{episodeNo}/dub",
+    "sub_link": "https://echo-anime.vercel.app/api/v2/playembed/https://zokoanime.video/stream/mal/{AniListID}/{episodeNo}/sub"
+  },
+  {
+    "name": "HD-4",
+    "key": "HD-4",
+    "type": "embed",
     "dub_link":  "https://echo-anime.vercel.app/api/v2/playembed/https://babastream.top/embed/{AniListID}/{episodeNo}/dub",
     "sub_link": "https://echo-anime.vercel.app/api/v2/playembed/https://babastream.top/embed/{AniListID}/{episodeNo}/sub"
   }
