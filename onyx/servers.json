@@ -50,7 +50,17 @@
     "key": "vidcore",
     "movieTemplate": "https://vidcore.io/movie/{showId}",
     "tvTemplate": "https://vidcore.io/tv/{showId}/{seasonNo}/{episodeNo}"
+  },
+  {
+    "name": "vidnest",
+    "key": "vidnest",
+    "movieTemplate": "https://vidnest.fun/movie/{showId}",
+    "tvTemplate": "https://vidnest.fun/tv/{showId}/{seasonNo}/{episodeNo}"
   }
+
+
+
+  
 
 
 ]
